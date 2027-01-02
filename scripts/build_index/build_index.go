@@ -140,7 +140,7 @@ func params(base, output, billType string, year int) (string, string) {
 func main() {
 	legislationDir := flag.String("legislation_dir", "../../../ny_legislation", "Path to checkout of ny_legislation")
 	outputDir := flag.String("output_dir", "../../build", "Path to output directory for index files")
-	year := flag.Int("year", 2025, "Year of legislation to build index for")
+	year := flag.Int("year", 2027, "Year of legislation to build index for")
 	flag.Parse()
 
 	if err := buildIndex(params(*legislationDir, *outputDir, "bills", *year)); err != nil {
